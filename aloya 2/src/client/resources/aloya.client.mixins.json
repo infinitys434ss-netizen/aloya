@@ -1,0 +1,16 @@
+{
+	"required": true,
+	"package": "zxc.yougame.client.mixin",
+	"compatibilityLevel": "JAVA_25",
+	"client": [
+		"ExampleClientMixin",
+		"GuiGraphicsExtractorAccessor",
+		"GuiRendererMixin"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	},
+	"overwrites": {
+		"requireAnnotations": true
+	}
+}
